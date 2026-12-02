@@ -1,12 +1,13 @@
 # MVP architecture: moved
 
-This document now lives in the product repository, **`ria-platform`**, as
-`docs/architecture.md`, next to the code it describes. It moved there at
+This document now lives in the product repository, **FinSight**
+([`jedinrk/finsight`](https://github.com/jedinrk/finsight/blob/main/docs/architecture.md),
+private; local folder `ria-platform`), as `docs/architecture.md`, next to the
+code it describes. It moved there at
 revision 2 (2 December 2026), which replaced AKS with **Azure Container Apps**
 as the compute platform on the architect's recommendation.
 
-`ria-platform` is not on GitHub yet, so the document cannot be linked from
-here. Ask the product owner for access.
+The repository is private; ask the product owner for access.
 
 Other documents in this repository still cite it by section, for example
 "`docs/architecture.md` section 4.3". Section numbers are unchanged in
