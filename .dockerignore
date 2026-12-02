@@ -1,0 +1,7 @@
+.git
+.context
+.conductor
+.DS_Store
+tests
+docs
+node_modules

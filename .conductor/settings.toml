@@ -1,0 +1,10 @@
+"$schema" = "https://conductor.build/schemas/settings.repo.schema.json"
+
+[scripts]
+run_mode = "concurrent"
+
+[scripts.run.container]
+command = "docker build -t ria-platform-mockup-$CONDUCTOR_WORKSPACE_ID . && docker run --rm --name ria-platform-mockup-$CONDUCTOR_WORKSPACE_ID -p $CONDUCTOR_PORT:8080 ria-platform-mockup-$CONDUCTOR_WORKSPACE_ID"
+available_in = [ "local" ]
+default = true
+icon = "container"
